@@ -1,0 +1,32 @@
+/* src/components/AddedItemsTable.css */
+.added-items-list {
+  margin-bottom: 40px;
+}
+
+.added-items-list h3 {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.added-items-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.added-items-list th,
+.added-items-list td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.added-items-list th {
+  background-color: #f9f9f9;
+  font-size: 0.9rem;
+}
+
+.added-items-list td {
+  font-size: 0.95rem;
+}

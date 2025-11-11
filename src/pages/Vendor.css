@@ -1,0 +1,218 @@
+/* === FILE Vendor.css BERSIH (PENGGANTI TOTAL) === */
+
+/* 1. Layout Halaman Utama */
+.vendor-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f5f5; /* Latar belakang abu-abu muda untuk konten */
+}
+
+.vendor-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.vendor-content {
+  padding: 20px;
+  overflow-x: auto; /* Memastikan tabel bisa di-scroll horizontal */
+}
+
+/* 2. Header (Search, Filter, Tombol Baru) */
+.vendor-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Kotak search abu-abu */
+.vendor-search {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  width: 220px;
+  background: #aaa; 
+  color: white;
+}
+
+.vendor-search::placeholder {
+  color: white; 
+}
+
+/* Kotak filter abu-abu */
+.vendor-filter {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: #aaa; 
+  font-size: 14px;
+  margin-right: 10px;
+  color: white; 
+  font-weight: bold;
+}
+
+.vendor-filter::placeholder {
+  color: white; 
+}
+
+/* Tombol "+ Baru" */
+.btn-new {
+  background: #3b82f6; /* Warna biru agar konsisten */
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  margin-left: auto; /* Mendorong tombol ke paling kanan */
+}
+
+/* 3. Tabel Vendor */
+.vendor-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px; /* Lebar minimum tabel sebelum scroll */
+  background-color: white;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.vendor-table th,
+.vendor-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.vendor-table th {
+  /* Ganti warna ungu menjadi biru tua agar sama dengan sidebar */
+  background-color: #0d254c; 
+  color: white;
+}
+
+.vendor-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* 4. Tombol Action di dalam Tabel (Edit, Delete, View) */
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.action-btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+}
+
+.action-btn.edit, .btn-edit {
+  background-color: #f39c12; /* Kuning */
+}
+
+.action-btn.delete, .btn-delete {
+  background-color: #e74c3c; /* Merah */
+}
+
+.action-btn.view {
+  background-color: #3498db; /* Biru muda */
+}
+
+
+/* 5. Modal Pop-up (Kode Perbaikan Terakhir) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  /* !important memastikan aturan ini MENANG melawan style lama */
+  background-color: #ffffff !important; 
+  color: #333 !important;
+  
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+}
+
+.modal h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #0d254c; /* Biru tua konsisten */
+  text-align: left;
+}
+
+.close-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 1.3rem;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close-icon:hover {
+  color: #333;
+}
+
+.vendor-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.vendor-form label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.vendor-form input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; 
+  background-color: #ffffff !important; 
+  color: #000000 !important;
+}
+
+.submit-btn {
+  background-color: #3b82f6; /* Biru cerah konsisten */
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 15px;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #2563eb;
+}

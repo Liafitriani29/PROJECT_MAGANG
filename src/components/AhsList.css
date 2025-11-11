@@ -1,0 +1,181 @@
+.ahs-table-container {
+  width: 100%;
+  overflow-x: auto; /* Memastikan tabel bisa di-scroll horizontal jika terlalu lebar */
+}
+
+.ahs-table {
+  width: 100%;
+  border-collapse: collapse; /* Menyatukan garis border */
+  font-size: 0.9rem;
+}
+
+.ahs-table th,
+.ahs-table td {
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.ahs-table th {
+  background-color: #f4f4f4; /* Warna header tabel */
+  font-weight: 600;
+  color: #333;
+}
+
+.ahs-table tbody tr.ahs-row {
+  cursor: pointer; /* Menunjukkan bahwa baris bisa diklik */
+  transition: background-color 0.2s ease;
+}
+
+.ahs-table tbody tr.ahs-row:hover {
+  background-color: #f5f5f5; /* Efek hover pada baris */
+}
+
+/* Ini adalah CSS terpenting: 
+  Menyorot baris yang sedang aktif/dipilih 
+*/
+.ahs-table tbody tr.ahs-row.active {
+  background-color: #e0e8ff; /* Warna biru muda (sesuaikan) */
+  font-weight: 600;
+}
+
+/* Opsi: Rata kanan untuk kolom angka */
+.ahs-table .text-right {
+  text-align: right;
+}
+/* src/components/AhsList.css */
+
+/* ... (style Anda yang sudah ada untuk .ahs-table, .ahs-row, dll.) ... */
+
+/* Style untuk baris yang aktif */
+.ahs-row.active {
+  background-color: #e0f7fa; /* Contoh warna highlight */
+  font-weight: bold;
+}
+
+/* Style untuk baris detail yang baru */
+.ahs-detail-row td {
+  /* Beri sedikit padding agar tidak menempel */
+  padding: 0;
+  border-top: none; /* Hapus border atas agar menyatu */
+}
+
+/* Kontainer di dalam sel detail */
+.ahs-detail-content {
+  padding: 16px;
+  background-color: #f9f9f9; /* Warna latar belakang yang sedikit berbeda */
+  border: 1px solid #eee;
+  border-top: 1px solid #ddd; /* Garis pemisah tipis */
+}
+
+.ahs-detail-content h4 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* Style untuk tabel detail di dalamnya (jika Anda pakai) */
+.ahs-detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.ahs-detail-table th,
+.ahs-detail-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.ahs-detail-table th {
+  background-color: #f0f0f0;
+}
+
+/* Helper untuk perataan teks (Anda sepertinya sudah punya) */
+.text-right {
+  text-align: right;
+}
+/* 3. Tabel AHS Utama */
+.ahs-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px; /* Lebar minimum tabel */
+  background-color: white;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+/* Judul Kolom Utama (AHS, URAIAN, etc) */
+.ahs-table > thead > tr > th {
+  background-color: #0d254c !important; /* <--- INI SOLUSINYA (Biru Tua) */
+  color: white !important;
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Baris data utama (AHS1, AHS2) */
+.ahs-table > tbody > tr.group-header > td {
+  padding: 12px 15px;
+  font-weight: bold;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+.ahs-table > tbody > tr.group-header:hover > td {
+  background-color: #f1f1f1;
+}
+
+/* 4. Sub-Tabel (Detail Item) */
+/* Ini adalah baris yang berisi sub-tabel */
+.detail-row > td {
+  padding: 0 !important; /* Hapus padding agar sub-tabel menempel */
+  border-bottom: 1px solid #ddd;
+}
+
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Judul Kolom Sub-Tabel (ITEM ID, URAIAN, etc) */
+.detail-table th {
+  background-color: #e9ecef; /* Abu-abu muda untuk header sub-tabel */
+  color: #333; /* Teks hitam */
+  padding: 10px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+/* Baris data sub-tabel */
+.detail-table td {
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+/* Baris Total di sub-tabel */
+.detail-table .total-row td {
+  font-weight: bold;
+  background-color: #f9f9f9;
+}
+
+/* 5. Tombol Aksi (jika ada) */
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+.action-btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+}
+.action-btn.edit { background-color: #f39c12; }
+.action-btn.delete { background-color: #e74c3c; }
+.action-btn.view { background-color: #3498db; }

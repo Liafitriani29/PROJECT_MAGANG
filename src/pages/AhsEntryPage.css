@@ -1,0 +1,28 @@
+/* src/pages/AhsEntryPage.css */
+
+/* ... (tambahkan di akhir file) ... */
+
+.total-hpp-container {
+  /* Sedikit naik agar lebih dekat dengan tabel */
+  margin-top: -20px; 
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #f4f7fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-hpp-container h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.total-hpp-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #6200EE; /* Warna ungu utama */
+}

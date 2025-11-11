@@ -1,0 +1,627 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+}
+
+.topbar h2 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2E1878;
+}
+
+.btn-new {
+  background: #2a187f;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 10px; /* 🔹 dikurangi dari 14px jadi 10px */
+  font-size: 13px;   /* 🔹 sedikit lebih kecil */
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-new:hover {
+  background: #1f1360;
+}
+
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.topbar h2 {
+  margin-right: auto;
+  font-size: 18px;
+  color: #1a1a40;
+}
+
+.search-input {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  min-width: 120px;
+}
+
+.btn-new {
+  background: #2a187f;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.btn-new:hover {
+  background: #1f1360;
+}
+.btn-new {
+background: #2a187f;
+color: white;
+border: none;
+border-radius: 20px;
+padding: 6px 10px;   /* Mengurangi ruang di dalam tombol */
+font-size: 13px;     /* Mengurangi ukuran teks tombol */
+cursor: pointer;
+transition: 0.2s;
+}
+
+.btn-new:hover {
+ background: #1f1360;
+}
+.topbar-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-export {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-export:hover {
+  background-color: #1976d2;
+}
+
+.btn-import {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-import:hover {
+  background-color: #388e3c;
+}
+.location-group {
+  display: flex;
+  gap: 8px;
+}
+
+.small-input {
+  width: 120px;
+}
+.location-group {
+  display: flex;
+  gap: 8px;
+}
+
+.small-input {
+  width: 130px;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 20px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+}
+
+.topbar h2 {
+  color: #2e1878;
+  font-size: 18px;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.location-group {
+  display: flex;
+  gap: 8px;
+}
+
+.small-input {
+  width: 130px;
+}
+
+.topbar-buttons {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.btn-export,
+.btn-import,
+.btn-new {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-export {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-export:hover {
+  background-color: #0069d9;
+}
+
+.btn-import {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-import:hover {
+  background-color: #218838;
+}
+
+.btn-new {
+  background-color: #2e1878;
+  color: white;
+}
+
+.btn-new:hover {
+  background-color: #1d0f52;
+}
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 20px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+}
+
+.topbar h2 {
+  color: #2e1878;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.location-group {
+  display: flex;
+  gap: 8px;
+}
+
+.small-input {
+  width: 130px;
+}
+
+.topbar-buttons {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.btn-export,
+.btn-import,
+.btn-new {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-export {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-export:hover {
+  background-color: #0069d9;
+}
+
+.btn-import {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-import:hover {
+  background-color: #218838;
+}
+
+.btn-new {
+  background-color: #2e1878;
+  color: white;
+}
+
+.btn-new:hover {
+  background-color: #1d0f52;
+}
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search-input.uniform-input {
+  width: 160px; /* ✅ samakan ukuran semua input */
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.topbar-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-export,
+.btn-import,
+.btn-new {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-export {
+  background: #007bff;
+  color: white;
+}
+
+.btn-import {
+  background: #28a745;
+  color: white;
+}
+
+.btn-new {
+  background: #2e1878;
+  color: white;
+}
+/* src/components/Topbar.css */
+
+/* * 1. Pengaturan Topbar Utama
+ * Menggunakan flex untuk memisahkan grup input (kiri) dan tombol (kanan).
+ */
+.topbar {
+  display: flex;
+  justify-content: space-between; /* Mendorong input ke kiri, tombol ke kanan */
+  align-items: center;          /* Menjaga semuanya tetap di tengah (vertikal) */
+  padding: 12px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  width: 100%;
+  box-sizing: border-box; /* Pastikan padding tidak merusak layout */
+}
+
+/* * 2. Pengaturan Grup Input (FIX UTAMA DI SINI)
+ * Ini adalah bagian terpenting untuk memperbaiki celah.
+ */
+.input-group {
+  display: flex;     /* Mengatur semua input dalam satu baris */
+  align-items: center; 
+  gap: 10px;         /* * INI KUNCINYA: 
+                       * Memberi jarak 10px yang KONSISTEN antar input.
+                       * Ganti '10px' jika ingin lebih lebar atau sempit.
+                       */
+}
+
+/* * 3. Pengaturan Input (FIX KEDUA DI SINI)
+ * Ini untuk membuat semua input memiliki ukuran yang sama.
+ */
+.search-input.uniform-input {
+  /* * INI KUNCINYA: 
+   * Tentukan lebar yang sama untuk semua input. 
+   * Sesuaikan '160px' ini dengan kebutuhan Anda.
+   */
+  width: 160px;
+  
+  /* Styling tambahan agar terlihat rapi */
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* * 4. Pengaturan Grup Tombol
+ * Menggunakan flex dan gap agar tombol juga rapi.
+ */
+.topbar-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Memberi jarak antar tombol */
+}
+
+/* * 5. Styling Tombol-Tombol
+ * (Anda bisa sesuaikan warnanya)
+ */
+.btn-export,
+.btn-import,
+.btn-new {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px; /* Jarak antara ikon dan teks */
+  transition: opacity 0.2s ease;
+}
+
+.btn-export:hover,
+.btn-import:hover,
+.btn-new:hover {
+  opacity: 0.9;
+}
+
+/* Warna sesuai gambar Anda */
+.btn-export {
+  background-color: #0d6efd; /* Biru */
+}
+
+.btn-import {
+  background-color: #198754; /* Hijau */
+}
+
+.btn-new {
+  background-color: #0d6efd; /* Biru (sesuai gambar, "+ Baru") */
+}
+/* src/components/Topbar.css */
+
+/* ... (biarkan style .topbar, .input-group, dll. seperti sebelumnya) ... */
+
+.search-input.uniform-input {
+  /* * 🛑 UBAH BARIS INI 
+   * Ganti nilai 'width' Anda saat ini (mungkin 160px) 
+   * ke nilai yang lebih besar.
+   *
+   * Coba mulai dengan 200px atau 220px.
+   */
+  width: 220px; /* <-- NAIKKAN ANGKA INI */
+  
+  /* ... (sisa style di bawah ini biarkan saja) ... */
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+/* Wrapper untuk input pencarian dengan ikon */
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 10px;
+  font-size: 14px;
+  color: #666;
+  pointer-events: none;
+}
+
+.search-with-icon {
+  padding-left: 30px !important; /* beri ruang agar teks tidak menimpa ikon */
+}
+/* ====== Dropdown Impor ====== */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 6px 0;
+  z-index: 20;
+  width: 180px;
+}
+
+.dropdown-menu button {
+  width: 100%;
+  padding: 8px 12px;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+}
+
+.dropdown-menu button:hover {
+  background: #f0f4ff;
+  color: #2e1878;
+}
+
+.btn-import {
+  background: #2e1878;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-import:hover {
+  background: #3c24a8;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.uniform-input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.search-wrapper {
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.search-with-icon {
+  padding-left: 28px;
+}
+
+.topbar-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 🔵 Tombol biru (Ekspor dan Baru) */
+.btn-blue {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #0056b3;
+}
+
+/* 🟢 Tombol hijau (Impor) */
+.btn-green {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-green:hover {
+  background-color: #1e7e34;
+}
+
+/* Dropdown styling */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 38px;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-menu button {
+  padding: 8px 12px;
+  background: white;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dropdown-menu button:hover {
+  background: #f0f0f0;
+}
+/* Topbar.css */
+
+.topbar {
+  /* ... (style Anda yang lain seperti display: flex, padding, dll.) ... */
+
+  /* VVV TAMBAHKAN DUA BARIS INI VVV */
+  width: 100%;
+  box-sizing: border-box;
+}

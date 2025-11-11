@@ -1,0 +1,94 @@
+/* src/components/ItemSearchModal.css */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 800px; /* Lebar modal */
+  max-height: 90vh; /* Tinggi modal */
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.close-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 1.5rem;
+  color: #888;
+  cursor: pointer;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  color: #0d254c;
+}
+
+.modal-content .search-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+.item-list-container {
+  overflow-y: auto; /* KUNCI: Membuat tabel bisa di-scroll */
+  max-height: 50vh; /* Batasi tinggi tabel */
+  border: 1px solid #ddd;
+}
+
+.item-search-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.item-search-table th,
+.item-search-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.item-search-table th {
+  background-color: #f9f9f9;
+  position: sticky; /* Membuat header tabel tetap di atas saat scroll */
+  top: 0;
+}
+
+.btn-select {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel {
+  margin-top: 20px;
+  background-color: #aaa;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: flex-end; /* Tombol batal di kanan bawah */
+}
